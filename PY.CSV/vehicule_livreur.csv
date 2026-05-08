@@ -1,0 +1,11 @@
+typeVeh;autonomie;capacite;nb Vehicule;nomLivreur;prenomLivreur;dateEmbauche
+Velo-cargo;45;120;10;;;
+Triporteur;60;160;15;;;
+UtilitaireElectrique;150;500;3;;;
+;;;;Martin;Paul;05/12/2023
+;;;;DUPONT;Alice;20/12/2025
+Velo-cargo;50;130;3;;;
+;;;;RAMES;Pedro;04/02/2018
+;;;;Didon;Robin;28/09/2023
+;;;;Rivierez;Solène;03/04/2020
+UtilitaireElectrique;200;700;2;;;

@@ -1,0 +1,7 @@
+date_sortie;client;ville_client;véhicule;poids total;adresse_complete;nb colis;livreur
+10/01/2026;Boulangerie du Centre ;LaRochelle;UtilitaireElectrique;23kg;12 Rue du Port, 17000 La Rochelle;2;Rames
+10/01/2026;Boulangerie du centre;La Rochelle;UtilitaireElectrique;23;12 Rue du Port 17000 La Rochelle;2;Rames
+12/01/2026;Panem;La Crèche;UtilitaireElectrique;100;Zone industrielle;1;Dupont
+12/01/2026;Tech&Co;Niort;Triporteur;12kg;4 rue de la gare - Niort;1;Didon
+12/01/2026;Tech and Co;NIORT;Tri porteur;12;4 rue de la gare NIORT;1;Didon
+12/01/2026;Université de Poitiers;Niort;Triporteur;;8 Rue Archimède - 79000 Niort;3;Didon

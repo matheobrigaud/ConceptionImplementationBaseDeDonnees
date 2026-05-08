@@ -1,0 +1,4 @@
+dateTour;vehicule;autonomie;capacite;livreur;provenance1;provenance2;provenance3;...
+10/01/2026;UTILITAIRE ELEC;200;700;Rames;02/01/2026 - Entrepot Nord;05/01/2026 - Hub Sud;;
+12/01/2026;UTILITAIRE ELEC;200;700;Dupont;05/01/2026 - Hub Sud;;;
+12/01/2026;Triporteur;45;120;Didon;02/01/2026 - Entrepot Nord;;;
